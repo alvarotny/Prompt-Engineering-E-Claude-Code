@@ -1,0 +1,18 @@
+Embedding o Representación vectorial
+
+✨Ejemplo => Perro con las siguientes coordenadas => [0.2, −0.5, 0.8, 0.3, …]
+✨Ejemplo2 => Gato q tambien tiene casi las mismas coordenadas => [0.21,-0.48, 0.79, 0.31..]
+
+💡Los LLM los reconocen gracias a los numeros distribuidos por el Embedding >= en otras palabras los categorisa POR => 
+✅=>ANIMALES
+✅=>MAMIFEROS
+✅=>DOMESTICOS
+
+💡Adicionalmente los LLM usas operaciones matemáticas para llegar a la palabra exacta, por Ejemplo =>
+✅=> REY - HOMBRE + MUJER == REINA  
+
+
+💡ANALISIS EN UN ESPACION MULTIDIMENCIONAL  DISTRIBUIDO POR 3 DIMENSIONES =>
+POR EJEMPLO AL ESCRIBIR "QUEEN" =>
+HARA UNA CAPTURA DE MUCHAS PALABRAS ESO SE CONSIGUE GRACIAS A LA LITERATURA Q TIENE POR DETRAS, LO USA CON
+EL PROPOSITO DE ENTRENARSE  Y SIMULAR NUESTRA INTELIGENCIA de esa forma logra entender lo q pedimos.

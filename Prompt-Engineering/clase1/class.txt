@@ -1,0 +1,16 @@
+✨Rol -> Quien reponde?:
+Ejemplo: Especialista en marketing
+
+✨Enfoque -> Que debe de hacer?
+Ejemplo: Crear una publicacion en linkedln
+💡Tips: Usa versos de accion(CREAR, REDACTAR, CALIFICAR)
+
+✨Limites -> Como debe hacerlo?
+Ejemplo:
+    #Extencion: max 150 caracteres
+    #Estilo: simple, concreto, coloquial
+
+✨Contexto: Con q info?
+Ejemplo: Software SaaS que automatiza contabilidad.
+
+
