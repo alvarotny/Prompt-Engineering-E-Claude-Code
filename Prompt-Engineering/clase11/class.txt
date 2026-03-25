@@ -1,0 +1,13 @@
+Modelos de razonamiento de ChatGPT y cadenas de pensamiento
+
+******PASO1 VERFICAMOS LAS RESOLUCIONES Q NOS PUEDE BRINDRAR CHATGPT********
+Ejemplo:
+un grupo de 23 personas quiere sentarse en mesas con 6 sillas cada una. ¿ son suficientes 4 mesas? Describeme el paso
+paso q harias para resolver este prolblema. Deme 3 alternativas.
+******PASO2 ANALIZAMOS LOS METODOS DE RESOLUCION Q NOS BRINDA CHATGPT********
+Ejemplo:
+Usando este template, resuelve el problema q te dare:$$\text{Capacidad total} = \text{Mesas disponibles} \times \text{Sillas por mesa}$$
+Problema:
+un grupo de 300 personas quiere sentarse en mesas con 6 sillas cada una. ¿ son suficientes 50 mesas?
+
+******PASO3 RALALIZAMOS UN ULTIMOS DIACNOSTICO SOBRE LOS EFECTOS Q PUEDE TRAER LA RESOLUCION********

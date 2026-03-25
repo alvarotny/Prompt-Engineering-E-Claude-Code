@@ -1,0 +1,7 @@
+Dame un promt para pedirle a perplexity q me cree un plan de trabajo para un web de un equipo de futbol 
+llamado platzi fc, nesecito solo la estructura del proyecto,  basados en webs de equipos de futbol profesionales.
+
+promt para arquitectura -> rol arquitectura -> creacion de la estructura dentro de: > perplexity
+                                                                                    > claude code opus 4.6
+                                                                                    > chat gpt
+                                                                                    > geminy pro

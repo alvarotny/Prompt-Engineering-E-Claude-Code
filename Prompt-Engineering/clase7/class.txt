@@ -1,0 +1,36 @@
+Estructura de prompts con etiquetas XML para IA
+
+➡️Convertir el formato humano (lista,titulo,indentacion) en una etiqueta XML
+➡️Promt mejora la claridad para la IA
+➡️Evitar resultados inconsistentes y errores.
+
+🧩 Principios basicos: 
+Actua como un profesional en odoo18 y ayudame con el siguiente indecente. Para empezar
+tenemos q verificar y analizar a q se debe la raiz del problema. Mi recomendacion es q usemos <importante>greep</importante> para el analisis del todo los modulos y asi llegar a la raiz del problema. Aqui tienes algunos detalles:
+
+<detalles>
+<tweet-error>	
+	El error q se tiene q diagnosticar es el siguiente:
+	<importante-de-un-error>
+		1: IDENTIFICAR EL ValueError:ValueError: External ID not found in the system: dv_l10n_pe_account_batch_payment_spot.payment_method_spot_in
+
+		2: IDENTIFICAR EL FILE:ile "/home/odoo/src/user/awp_account/dv_pc_account_detraction/models/account_journal.py", line 10, in _default_inbound_payment_methods
+    res |= self.env.ref('dv_l10n_pe_account_batch_payment_spot.payment_method_spot_in') | self.env.ref(
+
+		3: EL XMLID O CAMPO FALTANTE: dv_l10n_pe_account_batch_payment_spot.payment_method_spot_in
+
+</importante-de-un-error>
+</tweet-error>
+
+
+<tweet-de-solucion-posible>
+	grep -R "nombre del submodulo" -n ~/odoo18. Si en caso tienes un mejor greep pro favor hazmelo saber.
+</tweet-de-solucion-posible>
+<tweet-de-solucion-posible>
+	Revisar overrides en módulos personalizados.
+</tweet-de-solucion-posible>
+<tweet-de-solucion-posible>
+¿Qué otro análisis avanzado agregarías para asegurar que identificamos todas las dependencias del método?
+<tweet-de-solucion-posible>
+
+</detalles>

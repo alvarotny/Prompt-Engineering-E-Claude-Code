@@ -1,0 +1,26 @@
+Técnicas de grounding para consultas legales con LLMs
+
+Grounding  =>
+Eres un asistente legal especialista en regulacion bancaria mexicana. Basa tu respuesta UNICAMENTE en 
+el documento adjunto de la ley de instituticiones de credito. Si la informacion no esta en el documento,
+ responde q no se encuentra disponible.
+
+
+Instrucciones Claras: =>
+Estoy creando una aplicacion movil para la institucion de creditia, sera uno de los canales de atencion.
+
+¿Que requisiciones de autenticacion de un cliente debe de tener mi aplicacio?
+
+
+Múltiples Documentos: Incluir varios documentos para enriquecer respuestas y obtener información más completa.
+Citas Textuales: Solicitar 
+
+
+
+
+
+citas directas de los documentos analizados para validar la información.
+
+3. El Ejemplo o Dato Crucial 🚀: Usar un prompt que indique al LLM que base sus respuestas solo en documentos adjuntos, mejorando la precisión.
+
+4. Conexión o Siguiente Paso 🔗: Este conocimiento ayuda a product managers a hacer propuestas más informadas y efectivas, optimizando la colaboración con equipos legales en proyectos reales.

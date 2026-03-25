@@ -1,0 +1,70 @@
+Técnicas Zero-Shot y Few-Shot para Prompts Efectivos
+***************************************************
+
+✨ ZERO SHOT
+
+Dar instrucciones claras y directas, sin ningún ejemplo. Útil cuando la tarea es simple o muy específica.
+
+Ventajas
+
+No requiere ejemplos.
+
+Es rápido y directo.
+
+Desventajas
+
+Puede tener menos precisión cuando la tarea es compleja o ambigua.
+
+Ejemplo mejorado
+
+Actúa como un desarrollador experto en Odoo 18 y explícame esta función. 
+Indica también el impacto de modificarla, considerando que otros módulos podrían usarla.
+
+***************************************************
+✨Antes de usar Few SHOT PRIMERO PREGUNTEMONOS✨ =>
+✨HAY ambigüedad en la tarea o problema q voy a resolver?
+✨Es una tarea compleja o con múltiples soluciones posibles?
+✨Nesecito precision o replicar un formato en mi tarea?
+
+***************************************************
+✨FEW SHOT✨
+Provee ejemplos para guiar al modelo, ideal para tareas con ambigüedad o complejidad.
+
+🔹Ventajas:
+- Proporciona contexto y ejemplos específicos.
+- Puede mejorar la precisión y relevancia de las respuestas.
+
+🔹Desventajas:
+- Requiere que se seleccionen ejemplos adecuados y representativos.
+
+
+Ejemplo mejorado
+
+Actúa como un desarrollador experto en Odoo 18 y explícame esta función. Además, indica el impacto de
+modificarla considerando dependencias con otros módulos.
+Ejemplo de análisis previo recomendado:
+
+Verificar dónde más se usa el método con un grep:
+grep -R "nombre_del_metodo" -n ~/odoo18
+
+Revisar overrides en módulos personalizados.
+
+¿Qué otro análisis avanzado agregarías para asegurar que identificamos todas las dependencias del método?
+
+***************************************************
+Numero de ejemplos recomendados: 3 a 7 ejemplo para optimizar el rendimiento y evitar confusión.
+
+***************************************************
+Orden de ejemplo: La dispocion de los ejemplos puede influir en el rendimiento del modelo. 
+variarlo es fundamental para evitar sesgos y mejorar la generalizacion.
+
+***************************************************
+Estrategia de Prompt: Identificar la ambigüedad ayuda a decidir q tecnica usar ya sea Few Shot o zero Shot
+
+***************************************************
+Ambigüedades comunes en Odoo
+1. Ambigüedad por métodos overrideados
+
+Un mismo método puede estar definido en varios módulos
+
+

@@ -1,0 +1,30 @@
+Ventana de contexto y modelo de atención en LLMs
+
+Actúa como un profesional escritor y comprende esto:
+
+La ventana de contexto en LLMs es la cantidad máxima de texto (tokens) que el modelo puede considerar a la vez. Si un prompt 
+y su historial superan ese límite, el modelo olvida el inicio. Por eso:
+
+- Sé breve: resume solo lo esencial.
+- Repite contexto importante si es clave para la respuesta.
+
+El modelo de atención permite que el LLM enfoque partes puntuales del texto, identificando qué información 
+es más relevante al generar cada respuesta. Acciones recomendadas:
+
+- Destaca palabras clave y datos críticos.
+- Usa formato (negrita, listas, separación por secciones) para facilitar la atención del modelo.
+- Elimina información irrelevante; el “ruido” distrae la atención y reduce la calidad de la salida.
+
+Recuerda: aprovechar bien la ventana y atención aumenta precisión y relevancia en tus prompts.
+
+
+
+Trucos prácticos
+🔁 Repite lo esencial al final del prompt
+🔑 Resalta lo crítico → MAYÚSCULAS, signos, repeticiones
+❓ Haz preguntas y marca omisiones
+🔄 Reinicia chat si hay confusión
+🗂️ Incluye solo lo necesario (evita ruido)
+🎭 Mantén un único rol (o recuérdalo siempre)
+📏 Define formatos → longitud, tono, criterios
+- Fracciona tareas largas para no perder información relevante.

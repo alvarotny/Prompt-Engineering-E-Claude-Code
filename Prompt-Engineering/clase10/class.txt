@@ -1,0 +1,19 @@
+
+Cadena de pensamiento y verificación con múltiples métodos en LLMs
+
+La cadena de pensamiento (Chain-of-Thought, CoT) es una técnica utilizada en modelos de lenguajes grandes (LLMs) 
+para mejorar su capacidad de razonamiento mediante la generación de pasos intermedios antes de llegar a la 
+respuesta final. Sin embargo, esta técnica puede ser ineficiente o incluso incorrecta en algunos casos. Para 
+abordar estos problemas, se han propuesto varias variantes y métodos complementarios. A continuación, se presentan algunos enfoques:
+
+### 1. **Cadena de Pensamiento con Verificación (CoT + Verification)**
+   - **Descripción**: Después de generar una respuesta con CoT, se verifica su validez mediante un paso adicional de evaluación.
+   - **Ejemplo**:
+     - **Pregunta**: "Si un tren viaja a 60 km/h y otro a 40 km/h en direcciones opuestas, ¿cuál es la velocidad relativa?"
+     - **CoT**: "La velocidad relativa es la suma de las velocidades porque van en direcciones opuestas: 60 + 40 = 100 km/h."
+     - **Verificación**: "¿Es correcto? Sí, porque la velocidad relativa se calcula como la suma
+
+Ejemplo:
+    Como un especialista en contabilidad nesecito q hagas lo siguiente. Si tienes 3 camisetas q valen 30 dolares cada uno
+    pero adicional tienes un descuento de un 23% por cada camiseta. ¿Cuanto tienes que pagar por las 3 camisetas?
+    Deme 3 metodos q resuelvan este problema.

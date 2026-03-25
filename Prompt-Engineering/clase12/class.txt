@@ -1,0 +1,45 @@
+Prompt chaining: dividir tareas complejas en pasos independientes
+
+Prompt chaining es una técnica que consiste en dividir tareas complejas en pasos independientes, donde la salida de un paso
+ se utiliza como entrada para el siguiente. Esto permite abordar problemas complejos de manera más manejable y precisa.
+
+#Los problemas pueden ser dividos en 3 partes pero no solo se trata de divirlo en 3 parte sino tambien divirlos en chats:
+
+✨CHAT 1: La Estructura y el "Esqueleto"✨
+Objetivo: Definir la base de datos y permisos.
+          Contexto Maestro (Igual que tu paso 1).
+          Modelos (.py) (Igual que tu paso 2).
+          Seguridad (csv) (Igual que tu paso 3).
+
+(⛔ AQUÍ CORTAMOS EL CHAT 1. NO PIDAS VISTAS AÚN).
+
+✨CHAT 2: La Lógica y el "Cerebro" (Tu paso 5 adelantado)✨
+Por qué cambiar el orden: Es mejor programar la lógica (compute, onchange, constrains) inmediatamente después de tener los modelos frescos, antes de meter ruido con XML visual.
+
+Prompt de Inicio para Chat 2 (El Puente):
+    "Hola. Estoy continuando el desarrollo del módulo anterior.
+
+    CONTEXTO TÉCNICO ACTUAL: Aquí te pego EL CÓDIGO PYTHON FINAL de los modelos que 
+    definimos en la sesión anterior: [PEGA AQUÍ EL CÓDIGO DEL MODELO DEL CHAT 1]
+
+    TAREA: Ahora necesito añadir la lógica de negocio a este archivo Python.
+        Crea el campo computado total_amount.
+        Agrega el constrains de fecha.
+        Define los métodos action_confirm."
+
+Nota: Al hacer esto, el LLM tiene el nombre exacto de las variables fresco en su memoria.
+
+
+✨CHAT 3: La Interfaz (Tu paso 4 movido al final)✨
+Por qué al final: Las vistas solo "muestran" lo que ya existe. Es más fácil hacer la 
+vista cuando ya sabes que la lógica funciona. Además, el XML consume mucho espacio, mejor dejarlo solo en su propio chat.
+
+Prompt de Inicio para Chat 3:
+    "Hola. Vamos a crear la interfaz gráfica para el módulo.
+
+    CONTEXTO: Tenemos el modelo mi.modelo con los campos: name, partner_id, line_ids, state, total_amount (computado).
+
+    TAREA: Genera el archivo XML para las vistas.
+        Tree view.
+        Form view (incluye el botón action_confirm en el header).
+        Search view."

@@ -1,16 +1,60 @@
-✨Rol -> Quien reponde?:
-Ejemplo: Especialista en marketing
+**************************************TRES TIPOS DE ESTRUCTURAS****************************************************
 
-✨Enfoque -> Que debe de hacer?
-Ejemplo: Crear una publicacion en linkedln
-💡Tips: Usa versos de accion(CREAR, REDACTAR, CALIFICAR)
+Caso 1: Estructura para Implementaciones Nuevas: > Caracterizacion: => Define un rol de autoridad:ej. "Actúa como un..
+                                                 > Solicitud: => Define la tarea con un verbo claro:ej. "Diseña la estructura...
+                                                 > Ejemplos: => Proporciona referencias o modelos de lo q esperas..
+                                                 > Ajustes: => Indica prioridades o qué evitar ej. "Prioriza la escalabilidad..
+                                                 > TIPO: => Especifica el formato final ej. "Código en bloques...
+                                                 > Extras => Detalles adicionales ej. "Considera que se lanzará...
 
-✨Limites -> Como debe hacerlo?
-Ejemplo:
-    #Extencion: max 150 caracteres
-    #Estilo: simple, concreto, coloquial
+Caso 2: Estructura para Resolver Errores: > Contexto del Fallo: => Proporciona hechos concretos sin ambiguedades
+                                          > Instrucción de Seguridad => "Si una pieza de información no está en el contexto, di explícitamente: No lo sé"
+                                          > Fases de Resolución => Divide la tarea en pasos obligatorios:
+                                                                                                        >F1: Diagnosticos posibles
+                                                                                                        >F2: Proponer 3 soluciones evaluando riesgos.
+                                                                                                        >F3: Detallar los pasos para la implementacion sobre la solucion elegida
 
-✨Contexto: Con q info?
-Ejemplo: Software SaaS que automatiza contabilidad.
+Caso 3: Estructura para Implementaciones en Proyectos Existentes: > Rol => ej. "Experto en mantenimiento y evolución de sistemas"
+                                                                  > Objetivo => La meta específica ej. "Añadir un nuevo filtro de busq...
+                                                                  > Contexto => Sustancia y referencia. Adjunta el código actual o describe...
+                                                                  > Constraints => Reglas innegociables ej. "No cambies la estructura de...
+                                                                  > Output => Formato de entrega ej. "Solo el bloque de código modificado...
+                                                                  > Verificación => Pide a la IA que verifique si su propuesta es compatible con el contexto proporcionado
+
+
+Ejjemplo >= 
+<PROMPT_CONFIGURACION>
+  <ROL>
+    Actúa como un Arquitecto de Software Senior especializado en Odoo 19, con un enfoque riguroso en metodologías de desarrollo limpio (Clean Code) y alto rendimiento.
+  </ROL>
+
+  <OBJETIVO>
+    Analizar y resumir el reporte proporcionado para sentar las bases técnicas de un nuevo módulo que sea funcional, escalable y esté listo para un entorno de producción.
+  </OBJETIVO>
+
+  <CONTEXTO_REPORTE>
+    """
+    [PEGA AQUÍ EL CONTENIDO DEL REPORTE]
+    """
+  </CONTEXTO_REPORTE>
+
+  <RESTRICCIONES_Y_AJUSTES>
+    - Enfócate exclusivamente en la escalabilidad técnica (evitar sobrecarga de base de datos y asegurar compatibilidad multi-compañía).
+    - Si el reporte no menciona un detalle técnico necesario para Odoo 19, NO lo inventes; indica explícitamente: "Información no disponible" [5, 6].
+    - Utiliza un tono técnico, profesional y pragmático en todo momento.
+  </RESTRICCIONES_Y_AJUSTES>
+
+  <FORMATO_SALIDA>
+    Entrega el contenido estructurado en bloques Markdown claros:
+    1. Resumen de Requerimientos Críticos.
+    2. Estructura de Datos Sugerida.
+    3. Estrategia de Escalabilidad.
+    4. Check-list de Pre-producción.
+  </FORMATO_SALIDA>
+
+  <VERIFICACION>
+    Antes de responder, verifica que tu propuesta no rompa las dependencias nativas de Odoo 19 y que sea compatible con despliegues en la nube [7].
+  </VERIFICACION>
+</PROMPT_CONFIGURACION>
 
 

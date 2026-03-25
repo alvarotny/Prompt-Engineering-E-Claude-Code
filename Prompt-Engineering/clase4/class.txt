@@ -2,3 +2,6 @@ Creando roles efectivos =>
 
 ✨Actua como un climatologo experto y dime q es el clima?
 ✨Actua como un experto en odoo17 y ayuda con el siguiente error?
+
+=> Nesecitamos preguntarle al LLM q es un Dev profesional de odoo17 -> si notamos q describe al dev q nosotros pensamos entonces estamos en lo correcto
+=> Cuando pedimos resumenes o respuesta le tenemos q decir q en formato nos tiene q pasar -> pero antes de saber q formato nos hace mas familiar nosotros tenemos q averiguar cual es ese forma y de q forma sacarlo
